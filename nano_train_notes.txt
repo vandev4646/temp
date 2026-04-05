@@ -1,0 +1,15 @@
+Base Run
+step 2000: train loss 1.7276, val loss 1.8991
+iter 2000: loss 1.6911, time 623.25ms, mfu 0.02%
+
+Run with Layer 8 instead of 4
+step 2000: train loss 1.6848, val loss 1.8900
+iter 2000: loss 1.6784, time 1018.22ms, mfu 0.03%
+
+Run with 8 heads instead of 4
+step 2000: train loss 1.7300, val loss 1.9023
+iter 2000: loss 1.6937, time 574.73ms, mfu 0.02%
+
+Run with 6 layers and 2 heads
+step 2000: train loss 1.6965, val loss 1.9065
+iter 2000: loss 1.7566, time 1136.38ms, mfu 0.02%

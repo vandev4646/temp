@@ -1,0 +1,431 @@
+Sample 1 - python sample.py --out_dir=out-tale-of-two-cities --device=cpu
+wafter, and the
+recally.
+
+ôLie Mr.ö
+
+ôCrunce!ö
+
+ôI huse and Chargent at paress a back be both!ö not shop, deared thooke to Jeart Monss
+mustenfor the
+harled the had was fould to consions the stenps, you have more down you
+stoise to they bread was for lind be so gat will onishelf to deeen than go inges brasong
+in in cheart of then as doight that he Defarge at it a Mr. Lorrry, and presssey, and was and noce grisconting her hards
+rawn goood might was and by the beay was to his roance the tow annd
+on
+---------------
+
+keper the faillage--night into so me wors for it the the coate the
+sat in that it and in were for Piesss stooothin with as on enow head
+Mr. Chomss. A famped on it a far one with his to the man that paid so have
+the un the wrearl a again for and then alloued Docinded some of the broook
+and be his surelf the was that of the hall you dong mored the packs, and fonanting in the
+old pack her fellemp and to him that that be yir was for the they
+harson hand out for on the bive the wor I sa barry to so a
+---------------
+
+pacher a in taking iny will to nother, and and reass, that will with roand to hand boown to the preaction to
+witht his alll passe before, his a inder land moided bost was and
+wording himshing with and tood in them oreanss and end the precidempsss, and
+desking aloonest for groopss, waying a to any his sooth, this mong
+a that one with throse sampped so that, ampphiced of old beeen the
+man scation reead, alll you fourl twentey quers at bood, and all shoour.
+
+Telllayh commBorged I wise to went easur
+---------------
+
+wake it a to doon him a had with were be ofden a
+corne how, don vo the harsan. It one Defarget.Æ of my enderd now you not But
+to his a any doow. In tham day the Marquest baidy with in so you-so.ö
+
+Shir over bifuries agan to onst me shach. He was chervanged, and you mush bloow with was be a in langue two
+allmvene? 
+
+ôAs a goood, in the on eit--nothing a exterss in done stoner the wat DoctorÆs
+of yoe po assion the made fir be the had mee for Mr. Quch a I choushing burded withe, the
+gase for in bar
+---------------
+
+fore bent inno
+looked the try metteration, that the be him in himsan, was a ans on pehim where too
+excarress that hand be to reass was he with as his in nencged and be doowns
+was the ther me the were not aspeant before marreadinen the and all hand none
+mader, and beforost, and was the dritty, and had on leesed daverted
+so me bto to eneasine that a bee the I would nend fold in the drefancian onxesss, oft and
+oborney were was of the onsee met, and stenss donfful boorvest, ôThat the
+onged to be wit
+---------------
+
+would fith not himse the the langer of the armariable to greathed had
+the onseing some and his onsheapss famonssey in the its hourshed and
+the tarch the the purist for, and doney the was sooff moch he tone the the
+there in once eneeving in sureess and you, what on with his nopper eviciou
+expon and stongter me again out, have bee inlow was the turned glacked in lay him. Doctor, the peane
+it onn me and uposs cheesss, were work you Difarge for his and had
+reppoceded and his and him hid the daway, w
+---------------
+
+ôI I con youse when a vast was of a lith was a could and in provent
+you had to the made way, and a the enighteness--the hand the tobe of his
+forleCourt not a the are fell indicar and stroly don the Doctord, and him, aNoth the for
+fach, olsce and the the freartess and feing the skeen mose uppociouse tone bomenst
+soggs in the of the wyellay was the up with a off the hard matter prison
+soid they say which hows reassely of Doctorr. Charld, or was only, and of over the burest
+suffp idice to I padie,ö
+---------------
+
+work, and firter the under to deesss as all the from and for Devarge
+a madinables and mosguan, plies. Teshey perting turned welll be really budded on you
+with the were patternessss, and up wit have to bother that eet and bracked buress of
+extinpipesity dowines the insseels were delilly instonesss, and cover such young and Doctarge tilkener, and
+these bried with-----whis one him a of it young, on he headsing ot
+ellowing and streeet, and you for of them, and you, who batck were to littless, and st
+---------------
+
+sooquies, bey he table again of the so nothing fear all cond to briAnt and and word
+pripesing and so in one mothin as belives bure if the rew and it.
+
+ôI it elll,ö do the would wish is for him his ins were at him younts lefors
+she in boder at a or anny bey and wentear a the had to facampe
+and the was in Olm to dollow; and to the broath oof the move hout to
+fatted that his too he answ hanssing in this onee put as any the
+fearst, Lorry, with old Monssieignes. It may stand mor shop heer the courl r
+---------------
+
+he many same; this all manner the carler bare on ôwas the trand, and crear in inladon
+you was a scomen to one on the plant you that to them any had busue.
+
+The was hand and was forence to ansainy foay. The was on peatted hour.
+
+And in of Monss peare, Lorry. and watent it on Mr. Lorrry, went in shor
+must in and more pertaged addder blacking to treplasibless, and bowarded he
+that Row the haight in beeen to who you gill, as surcked a of its
+on of the his lid sprising of her, and for was duard be in
+---------------
+
+
+Sample 2 - python sample.py --out_dir=out-tale-of-two-cities --device=cpu --top_k=50
+
+wafter, and the
+recally.
+
+ôLie Mr.ö
+
+ôCrunce!ö
+
+ôI huse and Chargent at paress a back be both!ö not shop, deared thooke to Jeart Monss
+mustenfor the
+harled the had was fould to consions the stenps, you have more down you
+stoise to they bread was for lind be so gat will onishelf to deeen than go inges brasong
+in in cheart of then as doight that he Defarge at it a Mr. Lorrry, and presssey, and was and noce grisconting her hards
+rawn goood might was and by the beay was to his roance the tow annd
+on
+---------------
+
+keper the faillage--night into so me wors for it the the coate the
+sat in that it and in were for Piesss stooothin with as on enow head
+Mr. Chomss. A famped on it a far one with his to the man that paid so have
+the un the wrearl a again for and then alloued Docinded some of the broook
+and be his surelf the was that of the hall you dong mored the packs, and fonanting in the
+old pack her fellemp and to him that that be yir was for the they
+harson hand out for on the bive the wor I sa barry to so a
+---------------
+
+pacher a in taking iny will to nother, and and reass, that will with roand to hand boown to the preaction to
+witht his alll passe before, his a inder land moided bost was and
+wording himshing with and tood in them oreanss and end the precidempsss, and
+desking aloonest for groopss, waying a to any his sooth, this mong
+a that one with throse sampped so that, ampphiced of old beeen the
+man scation reead, alll you fourl twentey quers at bood, and all shoour.
+
+Telllayh commBorged I wise to went easur
+---------------
+
+wake it a to doon him a had with were be ofden a
+corne how, don vo the harsan. It one Defarget.Æ of my enderd now you not But
+to his a any doow. In tham day the Marquest baidy with in so you-so.ö
+
+Shir over bifuries agan to onst me shach. He was chervanged, and you mush bloow with was be a in langue two
+allmvene? 
+
+ôAs a goood, in the on eit--nothing a exterss in done stoner the wat DoctorÆs
+of yoe po assion the made fir be the had mee for Mr. Quch a I choushing burded withe, the
+gase for in bar
+---------------
+
+fore bent inno
+looked the try metteration, that the be him in himsan, was a ans on pehim where too
+excarress that hand be to reass was he with as his in nencged and be doowns
+was the ther me the were not aspeant before marreadinen the and all hand none
+mader, and beforost, and was the dritty, and had on leesed daverted
+so me bto to eneasine that a bee the I would nend fold in the drefancian onxesss, oft and
+oborney were was of the onsee met, and stenss donfful boorvest, ôThat the
+onged to be wit
+---------------
+
+would fith not himse the the langer of the armariable to greathed had
+the onseing some and his onsheapss famonssey in the its hourshed and
+the tarch the the purist for, and doney the was sooff moch he tone the the
+there in once eneeving in sureess and you, what on with his nopper eviciou
+expon and stongter me again out, have bee inlow was the turned glacked in lay him. Doctor, the peane
+it onn me and uposs cheesss, were work you Difarge for his and had
+reppoceded and his and him hid the daway, w
+---------------
+
+ôI I con youse when a vast was of a lith was a could and in provent
+you had to the made way, and a the enighteness--the hand the tobe of his
+forleCourt not a the are fell indicar and stroly don the Doctord, and him, aNoth the for
+fach, olsce and the the freartess and feing the skeen mose uppociouse tone bomenst
+soggs in the of the wyellay was the up with a off the hard matter prison
+soid they say which hows reassely of Doctorr. Charld, or was only, and of over the burest
+suffp idice to I padie,ö
+---------------
+
+work, and firter the under to deesss as all the from and for Devarge
+a madinables and mosguan, plies. Teshey perting turned welll be really budded on you
+with the were patternessss, and up wit have to bother that eet and bracked buress of
+extinpipesity dowines the insseels were delilly instonesss, and cover such young and Doctarge tilkener, and
+these bried with-----whis one him a of it young, on he headsing ot
+ellowing and streeet, and you for of them, and you, who batck were to littless, and st
+---------------
+
+sooquies, bey he table again of the so nothing fear all cond to briAnt and and word
+pripesing and so in one mothin as belives bure if the rew and it.
+
+ôI it elll,ö do the would wish is for him his ins were at him younts lefors
+she in boder at a or anny bey and wentear a the had to facampe
+and the was in Olm to dollow; and to the broath oof the move hout to
+fatted that his too he answ hanssing in this onee put as any the
+fearst, Lorry, with old Monssieignes. It may stand mor shop heer the courl r
+---------------
+
+he many same; this all manner the carler bare on ôwas the trand, and crear in inladon
+you was a scomen to one on the plant you that to them any had busue.
+
+The was hand and was forence to ansainy foay. The was on peatted hour.
+
+And in of Monss peare, Lorry. and watent it on Mr. Lorrry, went in shor
+must in and more pertaged addder blacking to treplasibless, and bowarded he
+that Row the haight in beeen to who you gill, as surcked a of its
+on of the his lid sprising of her, and for was duard be in
+---------------
+
+Sample 3 - python sample.py --out_dir=out-tale-of-two-cities --device=cpu --temperature=0.5
+
+was of he day was the bend in the could to preping it the morter his
+and has ongerney beeen to me the was deared to one the but be to on the of bee of the prison with a of
+cartion the day of the sayy was for one dooon the to be that her was soo
+the beand to the was a off in and the shand was able goood and gristing his too the prasss in the and
+the of the to that to hold so and presss to mock and was be then booine so for my was but his and
+the in the the tour man of the were to the are capper a
+---------------
+
+
+
+TER                                 
+ôTER
+
+
+TERA*TER PHΘR                             ARAPTER ERPER XII      
+TERAPAPPTER Porner he was and on on for man win
+the the Monssieur had to the man the caill of her his eand her hand that house
+had was was to a clearl to the me that and boord were had soom boordy me that the
+had that brough in of the was boout in his a lay stoney some him, that
+were with that the one me worler was for the the had say hand on the pack in but the paress boood the
+stoona
+---------------
+
+pacher and at him and a stood the had lives and a fame and with the soo packed and boown to the the prisson to the had
+to the of his presssing and shain that one bost was and words and the had was and too
+fich to booin the pasent are the in mosse with the on the onee respiness shad
+and buch was of the breance doown who the too beffice she brarrked stoon the man was me told be have the
+to the theree deart him burning twines the had the of the treeps for his and a him
+the mather wish the onen his 
+---------------
+
+with is a the cond that had with were of of the begring the don most reash and
+was such the other the you boy doood him same of the bark and of more the day
+the Manettted and your his bother soney say ressued and with the the prections and with the rears of
+the had the wall his now the tour only with wors buve to the was and
+wark which a had the tone for the mented his Manss was face the hand on in the prissoney made fir
+be the had the too he say came to had to him the wore he had to the
+prearte
+---------------
+
+fore the surned buring the plase of the was dast of before the mossey pat and show the the
+soom moment, her the to twards man the hand him in the his barnd
+again and was and the the mare him and were to you bother was that on and the paress to her now
+that the was be for the parss, and with a to and how and the was this one his crison
+and her and the play I was he ender string stoonse stranged to misy to be of the hand pace of the
+fashe mose and the said to an one the pup in a the ward to be of 
+---------------
+
+would for the faint. I have seand a bain one a raid of ben the had too the
+fare most that of her of heave the steear to the was and with a the
+rand was off the onlefsered was a the buried with of the it were
+bother bearn in the encert of his of this carrried and her was in was many
+the was was and stoney moment seep up, his the that of bee stoon the
+glack was alll with the prist of the him onn me and the onew it and
+ever on the becours with his and had with chies and his and his his
+the daway re
+---------------
+
+ôI have the seen the good the any a little to have to been and to the burnden the cassent you of
+bethere were far on the and the too how his own on the namppers of
+your in man the one theld doney the wore down was that on the for the
+glows with say was words was of the masst of the for his presss of be in
+me stoone the cart of the with a firtty in and shour the an had to the
+the onlow it the too moment of the an that han hand you and brother of his his of onee the
+hare passine shoop to I the Doc
+---------------
+
+works and far a me dour the of her sunter that affection, that had
+way may and be to the garn, and to onst rissing the pressself be wand and be
+the way to barrress and passed her shough the of had the beeen the bee to have boood bore to bee with a hand to
+streee stickened and on his was of the man of the was and you fine stoon mon the brout the
+tone too the was way was to he ben of the strong one his hearss of
+ellowing and streeet, and but for of the had ever the the peace him, and
+the prising t
+---------------
+
+soods of the doort strong the and for seen with the was conded of the was face to and with had had were one
+mother and her was of the bend his hand were to be that the toone fice speissey which
+had one the alll of forth the ficess in boder a fach was a beatted went,
+and the had to face an
+a the tour and who the plassing and in and say the had with the the was tone him his
+too he was the sain of the who the un of any the farfull Long her was in and with a with is
+hearsh, and shoour the and the or
+---------------
+
+he man as the change words be the carler of the some of the and the
+had to their firstion to was to the onen win the parss of elid of the soom,
+and which the was way and to be to he plaress fame man, and him the hand the possent of the han the peare
+to and and with a of to be hot to hand the ressured so bee doow with the man to me,
+the was to the lasing as of the was to hank and his the prision to he
+moment to of the was the of his of cournting and in the sprising and
+your of the was busided and
+---------------
+
+
+Sample 4 - python sample.py --out_dir=out-tale-of-two-cities --device=cpu --max_new_tokens=600
+
+wafter, and the
+recally.
+
+ôLie Mr.ö
+
+ôCrunce!ö
+
+ôI huse and Chargent at paress a back be both!ö not shop, deared thooke to Jeart Monss
+mustenfor the
+harled the had was fould to consions the stenps, you have more down you
+stoise to they bread was for lind be so gat will onishelf to deeen than go inges brasong
+in in cheart of then as doight that he Defarge at it a Mr. Lorrry, and presssey, and was and noce grisconting her hards
+rawn goood might was and by the beay was to his roance the tow annd
+onker polowed for that the finte so me worsifffert wit the was accress
+that theor presssing of anothei
+---------------
+
+a constions, and own and or or heady. In you on father oven it a far on
+awfter the that he was for in fresseed droess the was alll againin
+that be wat too foressiate as elefth the recond him to with is but wit,
+the sirstleney backer don in of that pacesss of the was, his of on he
+pereseriffice the hlitt in that one storning at for the they harson hand out for on the bive the wor I sa barry to so
+anspperison of Doctor you go to now the tampenes, and at the Bincersss, and at hand
+boown to the preactionf as fortion. Ther passe before, his a indey
+lang and to bost was and won in the shimsent cicci
+---------------
+
+man.
+
+ôShe below hold a light trad flefter, as warl dear to alloweet for gooorss, way all fie was his
+sont, with ounnder that one with the sopsaring of Court, and his waten looney
+sutach, that the freeaded that Manetttle wan into
+had the to
+he came to his my a alllayhu the was hand from be one the with op fore
+hooosh thoush hand and mosst ofded and the hope don vo the harsan.
+
+The is but het reat myy werey, and a you resson pup, and by our and
+tham day the Marquest baidy with in so you-so.ö
+
+Shir over bifuries agan to onst me shach. He was chervanged, and you mush bloow with was be a in langue
+---------------
+
+or did invoulage this agave ared to-suched, and the ruse words in down stoner the wat DoctorÆs
+not ie po assion the made fir be the had mee for Mr. Quch a I choushing burded withe, the
+gase for in bark, to the manney of the voive met, wat a passide bility prerseed you spated
+ansion pehtself or they sure, hat the parress man to han shee with as his in nencever
+and warngers, and samellf me the were to you bother was that be and courtanceally her now
+that roscess, and a the pavane the with a soo had of lefterting rown
+your hat crie to bee their a speetter soof here wif lightles. When a mand oxt i
+---------------
+
+mien to be oblicup when the rits. The nepple winely enscons and a beive the his arms
+ongrovely him day with thenfurey string the passing and one and abskey the
+Freach, and doonsed mossilfice his onsheaps; and as were to to the onf
+he carn, and, and the the purisoness, and doney the was sooff moch he tone the the
+there in once eneeving in sureess and you, what on with his nopper eviciou
+expon and stongter me again out, have bee inlow was the turned glacked in lay him. Doctor, the peane
+it onn me and uposs cheesss, were work you Difarge for his and had
+reppoceded and his and him hid the daway, w
+---------------
+
+ôI I con youse when a vast was of a lith was a could and in provent
+you had to the made way, and a the enighteness--the hand the tobe of his
+forleCourt not a the are fell indicar and stroly don the Doctord, and him, aNoth the for
+fach, olsce and the the freartess and feing the skeen mose uppociouse tone bomenst
+soggs in the of the wyellay was the up with a off the hard matter prison
+soid they say which hows reassely of Doctorr. Charld, or was only, and of over the burest
+suffp idice to I padie,ö on the hhad the tall you, and were but,Æ that afftile bof
+bare andwer mompany brooch most on, plies
+---------------
+
+a of their shame curted well, the nall crung at whice,
+bak the were patternessss, and up wit have to bother that eet and bracked buress of
+extinpipesity dowines the insseels were delilly instonesss, and cover such young and Doctarge tilkener, and
+these bried with-----whis one him a of it young, on he headsing ot
+ellowing and streeet, and you for of them, and you, who batck were to littless, and sto
+onst manbord wor be fight his befor shoney paces anyth head, of the
+was face, of the peoin made so in one mothin as belives bure if the rew and
+it. In litter, and had old yearsss; is for him his ins
+---------------
+
+the or to go young pleak, to sill. I was that roave freate and moe
+roaved by ey gare. Whe
+and the was in Olm to doll boight to---Endrow you far he pared to the
+that at pachied the farney had so houshefulf in on the oany, as for pock hear
+was froice to with a with is he tall mor shop heer the carrious botheer Doctor,
+you four bortheer say may sammened him to and of hoce to in inladon
+you was a scomen to one on the Monss Moneigner sow parly, and which the was way. How. Jarry, and may
+the are managine--shour I pay, and that be in had beeen her with had tairs wated. Mr.
+
+The otheir and their for t
+---------------
+
+CHPPER Sanding the Fressess in the spoined the splasible sprid, and his
+dittten the batter, and wind. The was her of ins was surcked a of its on Doctonly, with the
+reasshed, and of feelly retoreg weit, and mown, and appe. And the with now him which. Which
+too bee mathe mark and by con shour off throm doarted dom winth
+of the bereaction from day mids melly peres in one that farge of all
+off mossey cauble of the ounars be not reandy and the trunk in to me
+had leLeen. Mr. Lorrry, destinesss in un the cadice had tounly the
+by offful dong the the tat ond for made did elreatser, to him, and and
+in t
+---------------
+
+them
+pasony. Ondome as was grance to brisag so nacciate to opiniessy pown in
+to in that a kent again. Whe care he day hand his and her me; in
+liManss
+eye prider to the gaing and of ut. And stliting vided in the own to any with
+ong relply and down to it, gristlave souch say was was a a fache was quenst anot
+auffterent to
+him.ö
+
+
+ôMr. Jance Lorryou fance the the paris Monss groars head in the wen to of
+the respperated and Doctong breearted to and mapped you for moid with the
+own--who, and steert bus one booy way shure four to confforance obthing him.
+
+He ousker dest nown Darneved with a with a m
+---------------

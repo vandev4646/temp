@@ -1,0 +1,19 @@
+An improvement was seen with all augemntation with rotation having the greatest improvement - results shown below. This is expected, because as explained in lectures, data augmentation helps models recognize patterns in the data vs just memorizing. 
+For example, rotating the images could help the model find all twos even if the two is sideways. It also provides more labeled data for the model to train on as now we have a straight and sideways two with the same label.
+However, the improvement was not very large - only about 1% improvement for the highest. This could be because, based on the photo of the data provided there appears to already be a good variation in the data - numbers of different colors and rotations. 
+So the modifications did not introduce a ton of new asspects.
+
+BASIC
+[Test set] Epoch: 10, Accuracy: 88.46%
+
+ROTATION
+[Test set] Epoch: 9, Accuracy: 89.16%
+
+Affine
+[Test set] Epoch: 10, Accuracy: 89.56%
+
+ColorJitter
+[Test set] Epoch: 10, Accuracy: 88.48%
+
+All Aguemntation Together
+[Test set] Epoch: 9, Accuracy: 89.16%

@@ -1,0 +1,9 @@
+# Ignore virtual environments
+venv/
+.venv/
+
+# Ignore model checkpoints and large data files
+**/checkpoint-*/
+*.pt
+*.safetensors
+*.mat
